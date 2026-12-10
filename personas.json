@@ -214,5 +214,41 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "jordan",
+    "platform": "web",
+    "profile": "College basketball guard, 20, has celiac disease, logs food on the go between class and practice. Fast with phones, little patience.",
+    "goal": "Log breakfast and a snack, add a glass of water, and find out how close you are to today's calorie and protein targets.",
+    "locale": "en-US",
+    "geo": [45.5152, -122.6784],
+    "device": {"name": "iPhone 15 Pro, Safari (WebKit)", "emulate": "iPhone 15 Pro", "theme": "dark"}
+  },
+  {
+    "id": "maya",
+    "platform": "web",
+    "profile": "Teammate, 19, likes making every app look like her own. Old small iPhone, light mode.",
+    "goal": "Change the app's colors, put the buttons you use most first on the home screen and hide one you never use, check Today matches, then reset everything to the original look.",
+    "locale": "en-US",
+    "geo": [45.5152, -122.6784],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+  },
+  {
+    "id": "dani",
+    "platform": "web",
+    "profile": "Student athlete, 21, packed schedule, plans the week on Sunday night. Android phone in dark mode.",
+    "goal": "Add tomorrow's class and practice to the plan, log last night's sleep and how your stomach feels today, then see what the week's trends say.",
+    "locale": "en-US",
+    "geo": [45.5152, -122.6784],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+  },
+  {
+    "id": "sam",
+    "platform": "web",
+    "profile": "Freshman walk-on, 18, never tracked food before, gets queasy from moving screens, reduced motion on.",
+    "goal": "Understand what the app is for from the tour alone, log one meal and check it is gluten free, and notice anything that moves on its own.",
+    "locale": "en-US",
+    "geo": [45.5152, -122.6784],
+    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
   }
 ]

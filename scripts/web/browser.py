@@ -176,12 +176,13 @@ class Browser:
         with contextlib.suppress(Exception):
             self.page.wait_for_load_state("domcontentloaded", timeout=10000)
 
-    def touch(self, points, hold=0.0):
+    def touch(self, points, hold=0.0, lead=0.0):
         """Chromium only: real touch events through CDP, one finger along points [(x, y), ...]."""
         points = [self.to_input(x, y) for x, y in points]
         cdp = self.context.new_cdp_session(self.page)
         x, y = points[0]
         cdp.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [{"x": x, "y": y}]})
+        self.pump(int(lead * 1000))  # a finger held still first (hold-drag)
         for x, y in points[1:]:
             cdp.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": [{"x": x, "y": y}]})
             self.pump()
@@ -189,11 +190,12 @@ class Browser:
         cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []})
         cdp.detach()
 
-    def drag(self, points, hold=0.0):
+    def drag(self, points, hold=0.0, lead=0.0):
         """WebKit has no touch input in Playwright beyond a tap: a pointer drag (pointer events, no native scroll)."""
         m = self.page.mouse
         m.move(*points[0])
         m.down()
+        self.pump(int(lead * 1000))
         for x, y in points[1:]:
             m.move(x, y)
         self.pump(int(hold * 1000))
@@ -229,6 +231,12 @@ class Browser:
             self.touch(steps)
         elif self.page.evaluate(PAN_JS, [x1, y1, x1 - x2, y1 - y2]) != "scrolled":
             self.drag(steps)  # the page handles the finger itself (touch-action), or nothing scrolls there
+
+    def cmd_hold_drag(self, a):
+        """Hold a finger still, then drag: how a phone picks an item up to move it (home-screen style)."""
+        x1, y1, x2, y2 = numbers(a[:4])
+        steps = [(x1 + (x2 - x1) * i / 12, y1 + (y2 - y1) * i / 12) for i in range(13)]
+        (self.touch if self.engine == "chromium" else self.drag)(steps, hold=0.2, lead=0.7)
 
     def cmd_scroll(self, a):
         p = self.page
