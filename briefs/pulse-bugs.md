@@ -17,21 +17,21 @@ This is the developer build. It fills itself with made-up sample data each day,
 so the foods and numbers are fake: judge how the app handles them.
 - Do not tap the "New look · switch" pill. Do not sign in to sync, do not link
   real calendars, and do not erase all data (it ends your test).
-- A tour may open on first launch. jordan goes through it; everyone else taps
+- A tour may open on first launch. maya goes through it; everyone else taps
   "Skip tour".
 
 ## Your area
 Test the area for your persona id, in this order, then use any actions left on
 anything in the app you have not touched yet.
 
-- **dani: Food.** Add a food from Recent, from My foods and from a search;
+- **sam: Food.** Add a food from Recent, from My foods and from a search;
   change its meal and amount before adding; add two foods in a row to different
   meals. Edit an entry (change grams and meal), then delete one. Try "Same as
   yesterday" if it shows, and "Eat one" on a meal prep. Add water with the +
   menu, type an exact amount, then subtract some. Log a caffeine drink. After
   EVERY change, go to Today and check the calorie ring, protein bar and the
   water ring moved by the right amount.
-- **sam: Settings and Customize.** Open Settings > Customize. Theme page: pick
+- **jordan: Settings and Customize.** Open Settings > Customize. Theme page: pick
   a theme, change the accent, the background tone, Text size (try Larger) and
   Corners. Colors page: recolor two logs and one calendar kind. Layout page:
   `hold-drag` a home button to a new spot, tap one to hide it, reorder a Today
@@ -39,13 +39,13 @@ anything in the app you have not touched yet.
   bar all match. With Text size Larger, look for cut or overlapping text on
   every tab. Then Reset to default and check everything went back. Also change
   a daily goal in Settings and check Today uses it.
-- **maya: Plan and Body.** Plan: add an event with a time, one without a time,
+- **dani: Plan and Body.** Plan: add an event with a time, one without a time,
   edit one, delete one; add a to-do with a due date, tick it, untick it; move
   to next week and back. Body: log last night's sleep, then edit it; log a
   training session; check off a med; log an injury; log your stomach; add a
   journal line. After each, check the card shows what you entered. Then open
   Trends, switch Week and Month, and check the numbers match what you logged.
-- **jordan: Tour, Today, dates and scrolling.** Go through the whole tour. On
+- **maya: Tour, Today, dates and scrolling.** Go through the whole tour. On
   Today, use the date arrows to go to yesterday, log something there, come back
   to today and check it landed on the right day. Do the same with a quick-log
   button (Water) while looking at yesterday: it must log on yesterday. Open
