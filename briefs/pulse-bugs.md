@@ -70,6 +70,9 @@ anything in the app you have not touched yet.
 - Two places that disagree about the same fact.
 
 ## Not bugs (do not report)
+- "All reminders" shows off when any reminder below it is off; Period heads-up is off by default, so this is expected.
+- The round + button floats over content near the bottom right; scroll to see what is under it.
+- Corners "Sharp" is a small radius (3 px), not square; compare against Soft before reporting.
 - A time zone tag such as "UTC" after a time: the test phone runs on UTC, and
   Pulse adds the zone when the phone is not on Pacific time.
 - Time and date fields that show seconds or open a grey picker: that is the
