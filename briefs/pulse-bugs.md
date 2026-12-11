@@ -82,6 +82,8 @@ anything in the app you have not touched yet.
 - Ask Pulse saying it cannot answer: it needs the real account.
 - A caffeine drink also listed as a food in a meal: drinks are logged as food.
 - Long names ending in "…" when Text size is Large or Larger.
+- Trends: Calories "avg / day" and Intake vs burned "avg eaten" differing a little: the second only counts days that have a burn reading.
+- A body area's sleep need differing from the Settings sleep goal: the need adds time after short nights or hard days and says why.
 - The notifications or calendar prompt opening after a reload: it is meant to.
 - Wording or design you would change, and features you would add.
 
